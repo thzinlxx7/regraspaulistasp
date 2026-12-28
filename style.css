@@ -9,3 +9,23 @@ footer{border-top:1px solid var(--border);background:#110d19}.footer-inner{displ
 @media(max-width:900px){.rule-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-inner{grid-template-columns:1.2fr .85fr;gap:24px}.hero-summary{padding:22px}.nav nav{gap:16px}.accum-card{padding:18px}}
 @media(max-width:640px){html{scroll-padding-top:116px}.shell{width:calc(100% - 32px)}.nav{min-height:unset;flex-direction:column;align-items:flex-start;gap:13px;padding-block:12px}.brand-mark{width:36px;height:36px;font-size:25px;border-radius:10px}.brand-name{font-size:14px}.brand-name small{font-size:8px}.nav nav{width:100%;gap:18px;overflow-x:auto;white-space:nowrap;font-size:12px;scrollbar-width:none}.nav nav a{padding:0 0 3px}.hero-inner{padding-block:36px;grid-template-columns:1fr;gap:24px}.hero h1{font-size:47px}.hero-content>p{font-size:14px}.hero-summary{padding:17px 20px}.summary-number{font-size:50px}.summary-label{font-size:14px}.summary-line{margin:12px 0}.content{padding-top:30px;padding-bottom:40px}.rule-grid,.accum-grid{grid-template-columns:1fr}.rule-card{padding:16px}.rule-heading{margin-bottom:12px}.penalty p{font-size:14px}.controls{padding:12px}.filter{padding:7px 10px;font-size:11px}.accum,.observations{margin-top:32px}.observations{padding:18px}.footer-inner{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Descrições, exemplos e normas das ações permitidas */
+.group-heading{font-size:19px;font-weight:800;letter-spacing:-.015em;margin:0 0 14px}
+.rule-group+.rule-group{margin-top:34px}
+.group-description{color:var(--muted);font-size:14px;margin:-7px 0 18px;max-width:780px}
+.rule-card{display:flex;flex-direction:column}
+.rule-info{margin-bottom:17px;min-width:0}
+.rule-subtitle{font-size:12px;color:#c9aff7;font-weight:750;margin:0 0 8px}
+.rule-definition{margin:0;color:#e6dfef;font-size:14px;line-height:1.6}
+.rule-example{margin:12px 0 0;color:#c8bed8;background:#20192b;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.55}
+.rule-example strong{color:#dccbfa}
+.penalties{margin-top:auto}
+.action-card{border-color:#3d574f}
+.action-card:hover{border-color:#70ba9e}
+.action-status{display:inline-block;background:#16382e;color:#a8e5c8;font-size:12px;font-weight:800;padding:5px 10px;border:1px solid #315749;border-radius:7px;margin:0 0 10px}
+.action-card .rule-info h4{font-size:13px;color:#d5c6ed;margin:14px 0 7px}
+.action-list{font-size:13px;line-height:1.55;margin:0;padding-left:18px;color:#dfd7e9;display:grid;gap:8px}
+.action-list li::marker{color:#9fd7c1}
+@media(max-width:900px){.action-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.group-heading{font-size:18px}.rule-subtitle{font-size:13px}.rule-example{font-size:13px}.action-list{font-size:14px}}

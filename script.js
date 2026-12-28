@@ -5,6 +5,7 @@ const cards = [...document.querySelectorAll('.rule-card')];
 const count = document.querySelector('#result');
 const empty = document.querySelector('#empty');
 const reset = document.querySelector('#reset');
+const groups = [...document.querySelectorAll('.rule-group')];
 const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 const cardTexts = cards.map(card => normalize(card.textContent));
 let active = 'all';
@@ -17,7 +18,8 @@ function update() {
     card.hidden = !(categoryMatches && searchMatches);
     if (!card.hidden) visible++;
   });
-  count.textContent = visible === 1 ? '1 infração' : visible + ' infrações';
+  groups.forEach(group => { group.hidden = ![...group.querySelectorAll('.rule-card')].some(card => !card.hidden); });
+  count.textContent = visible === 1 ? '1 regra' : visible + ' regras';
   empty.hidden = visible !== 0;
   reset.hidden = active === 'all' && terms.length === 0;
   filters.forEach(button => {

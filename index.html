@@ -22,12 +22,12 @@
       <div class="hero-content">
         <div class="hero-label"><span></span> REGULAMENTO DA CIDADE</div>
         <h1>Regras da<br><strong>Paulista SP.</strong></h1>
-        <p>Conheça as infrações, suas punições e as consequências da reincidência antes de jogar na cidade.</p>
+        <p>Aprenda o que cada regra significa, quais ações são permitidas e quais punições são aplicadas quando as normas da cidade são descumpridas.</p>
         <a class="hero-button" href="#regras">Consultar regras <span aria-hidden="true">↓</span></a>
       </div>
       <aside class="hero-summary" aria-label="Resumo do regulamento">
         <div class="summary-number">23<span>.</span></div>
-        <div class="summary-label">Infrações regulamentadas</div>
+        <div class="summary-label">Regras do regulamento</div>
         <div class="summary-line"></div>
         <div class="summary-note"><span class="status-dot"></span><span>As punições são avaliadas pela administração, conforme as provas, a gravidade e a reincidência.</span></div>
       </aside>
@@ -35,136 +35,191 @@
   </section>
   <div class="shell content">
     <section id="regras" aria-labelledby="rules-title">
-      <div class="section-head"><div><h2 id="rules-title">Infrações e punições</h2><p>Consulte o regulamento completo da cidade.</p></div></div>
+      <div class="section-head"><div><h2 id="rules-title">Regulamento de roleplay</h2><p>Entenda as infrações, as ações permitidas e as consequências de descumprir as regras.</p></div></div>
       <div class="controls" id="controls" hidden>
-        <label class="search"><span class="search-icon" aria-hidden="true"></span><span class="sr-only">Pesquisar infrações</span><input id="search" type="search" placeholder="Buscar por infração ou punição..." autocomplete="off"></label>
-        <div class="filters" aria-label="Filtrar tipo de punição">
+        <label class="search"><span class="search-icon" aria-hidden="true"></span><span class="sr-only">Pesquisar regras</span><input id="search" type="search" placeholder="Buscar por regra, exemplo ou punição..." autocomplete="off"></label>
+        <div class="filters" aria-label="Filtrar regras ou tipo de punição">
           <button class="filter active" type="button" data-filter="all" aria-pressed="true">Todas</button>
+          <button class="filter" type="button" data-filter="acao" aria-pressed="false">Ações permitidas</button>
           <button class="filter" type="button" data-filter="advertencia" aria-pressed="false">Advertência</button>
           <button class="filter" type="button" data-filter="prisao" aria-pressed="false">Prisão administrativa</button>
           <button class="filter" type="button" data-filter="banimento" aria-pressed="false">Banimento temporário</button>
           <button class="filter" type="button" data-filter="permanente" aria-pressed="false">Permanente</button>
         </div>
-        <div class="result-row"><span id="result" role="status" aria-live="polite">23 infrações</span><button type="button" id="reset" hidden>Limpar filtros</button></div>
+        <div class="result-row"><span id="result" role="status" aria-live="polite">23 regras</span><button type="button" id="reset" hidden>Limpar filtros</button></div>
       </div>
+      <div class="rule-group" id="infractions-group">
+      <h3 class="group-heading">Infrações de RP</h3>
       <div class="rule-grid" id="rule-grid">
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🚗</span><h3>VDM</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>60 a 120 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Vehicle Deathmatch</p><p class="rule-definition">Utilizar um veículo para atropelar, ferir ou eliminar outro jogador sem uma justificativa válida de RP, ou como forma de atrapalhar a experiência dos demais.</p><p class="rule-example"><strong>Exemplo:</strong> Atropelar um pedestre de propósito sem contexto de RP.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>60 a 120 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>3 a 7 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🔴</span><h3>RDM</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>60 a 120 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Random Deathmatch</p><p class="rule-definition">Agredir ou matar outro personagem sem motivo válido dentro da história, sem interação prévia adequada à cena ou sem que as regras da ação permitam o confronto.</p><p class="rule-example"><strong>Exemplo:</strong> Atirar em um jogador aleatório apenas porque ele passou na rua.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>60 a 120 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>3 a 7 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card severe" data-tags="permanente">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🌑</span><h3>DARK RP</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>Banimento permanente após comprovação.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Roleplay de conteúdo extremo</p><p class="rule-definition">É proibida a interpretação de cenas que envolvam abuso sexual, violência sexual, discriminação, humilhação extrema ou outros conteúdos excessivos que violem os limites da comunidade.</p><p class="rule-example"><strong>Exemplo:</strong> Forçar outro jogador a participar de uma cena de abuso ou discriminação.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>Banimento permanente após comprovação.</p></div>
       
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">❤️</span><h3>AMOR À VIDA</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Valorize a vida do personagem</p><p class="rule-definition">O jogador deve preservar a vida e a integridade de seu personagem, agindo de forma coerente diante de situações de risco e respeitando o contexto da ação.</p><p class="rule-example"><strong>Exemplo:</strong> Ignorar uma ameaça evidente e agir como se seu personagem fosse invencível.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 3 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="advertencia banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🔥</span><h3>FLAMING</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>Advertência.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Provocação e hostilidade</p><p class="rule-definition">Provocar, ofender ou atacar outros jogadores de forma abusiva, principalmente com o objetivo de causar brigas fora do personagem. Conflitos interpretados não autorizam ataques pessoais.</p><p class="rule-example"><strong>Exemplo:</strong> Insultar a pessoa por trás do personagem após perder uma ação.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>Advertência.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 7 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">💪</span><h3>POWER GAMING</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 90 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Ações irreais ou forçadas</p><p class="rule-definition">Explorar mecânicas ou executar ações incompatíveis com as limitações do personagem e do cenário, ou impor ações a outra pessoa sem possibilidade de reação dentro do RP.</p><p class="rule-example"><strong>Exemplo:</strong> Ignorar ferimentos graves e continuar agindo normalmente como se nada tivesse ocorrido.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 90 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 3 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🚪</span><h3>COMBAT LOGGING</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>60 a 120 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Sair durante uma ação</p><p class="rule-definition">Desconectar-se, fechar o jogo ou sair da cidade intencionalmente para evitar as consequências de uma ação em andamento. Caso ocorra uma queda de conexão, retorne e comunique a staff pelos canais oficiais.</p><p class="rule-example"><strong>Exemplo:</strong> Deslogar durante uma abordagem policial para evitar a prisão no jogo.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>60 a 120 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>3 a 7 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">📦</span><h3>LOOT BOXING</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Saque indevido de itens</p><p class="rule-definition">Retirar ou recolher itens de outro personagem, especialmente quando está caído ou incapacitado, sem contexto válido de RP ou em desacordo com as regras da ação.</p><p class="rule-example"><strong>Exemplo:</strong> Saquear inventários de jogadores caídos sem participar da cena ou sem autorização pelas regras.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 3 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🧠</span><h3>METAGAMING</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>60 a 120 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Informações de fora do RP</p><p class="rule-definition">Utilizar informações obtidas fora do personagem para conseguir vantagem dentro da cidade. Conhecimento do jogador não é automaticamente conhecimento do personagem.</p><p class="rule-example"><strong>Exemplo:</strong> Usar uma live, uma conversa no Discord ou mensagens externas para descobrir a localização de um personagem.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>60 a 120 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>3 a 7 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="banimento permanente">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">⚙️</span><h3>USO INDEVIDO DE CITIZEN</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>7 a 30 dias de banimento.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Modificações indevidas do cliente</p><p class="rule-definition">Utilizar alterações não permitidas no cliente do FiveM, em arquivos Citizen ou em recursos similares para ganhar vantagem injusta, remover limitações do jogo ou prejudicar os demais.</p><p class="rule-example"><strong>Exemplo:</strong> Usar uma modificação proibida que facilite a visualização de outros jogadores.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>7 a 30 dias de banimento.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Casos graves</span><p>Banimento permanente.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="advertencia prisao">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🎙️</span><h3>MIC SPAM</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>Advertência.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Abuso do microfone</p><p class="rule-definition">Utilizar o microfone para reproduzir sons repetitivos, gritos, músicas ou ruídos que atrapalhem a comunicação e o andamento das cenas.</p><p class="rule-example"><strong>Exemplo:</strong> Reproduzir áudios altos continuamente no chat de voz durante um atendimento.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>Advertência.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>30 a 60 minutos de prisão administrativa.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🧍</span><h3>ABANDONO DE CENA</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 90 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Interromper o RP indevidamente</p><p class="rule-definition">Abandonar uma cena ativa sem justificativa válida, sem respeitar o desfecho ou sem seguir a orientação da administração quando necessário.</p><p class="rule-example"><strong>Exemplo:</strong> Sair correndo de uma cena já iniciada apenas para evitar suas consequências, sem contexto de RP.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 90 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 3 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">👥</span><h3>INTERFERÊNCIA INDEVIDA EM CENAS</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Entrar em uma ação sem contexto</p><p class="rule-definition">Interromper ou participar de uma ação de terceiros sem vínculo válido com a história ou com o objetivo de beneficiar participantes ou prejudicar a cena.</p><p class="rule-example"><strong>Exemplo:</strong> Invadir uma ocorrência policial de terceiros apenas para atrapalhar a ação.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 3 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="advertencia prisao">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">📻</span><h3>ABUSO DE RÁDIO</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>Advertência.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Uso inadequado da comunicação</p><p class="rule-definition">Fazer spam, transmitir sons excessivos ou utilizar a rádio de forma abusiva, desrespeitando a comunicação dos demais e as permissões de frequência da cidade.</p><p class="rule-example"><strong>Exemplo:</strong> Interromper repetidamente a comunicação da organização com ruídos ou provocações.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>Advertência.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>30 a 60 minutos de prisão administrativa.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🛠️</span><h3>ABUSO DE ANIMAÇÕES</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 90 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Exploração de emotes</p><p class="rule-definition">Usar animações ou emotes de maneira indevida para obter vantagem, escapar das consequências da cena ou explorar falhas das mecânicas do jogo.</p><p class="rule-example"><strong>Exemplo:</strong> Utilizar um emote para tentar escapar de uma ação que o personagem não poderia evitar normalmente.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 90 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 3 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card severe" data-tags="permanente">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🪦</span><h3>RESPECT RP</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>Banimento permanente após comprovação.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Respeito aos participantes</p><p class="rule-definition">É obrigatório respeitar a dignidade e os limites dos demais jogadores. É proibido utilizar o RP como justificativa para assédio, discriminação, perseguição pessoal ou desrespeito grave.</p><p class="rule-example"><strong>Exemplo:</strong> Atacar ou constranger alguém por características pessoais reais sob o pretexto de interpretar um personagem.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>Banimento permanente após comprovação.</p></div>
       
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🚘</span><h3>DRIVE RP</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Condução coerente com o roleplay</p><p class="rule-definition">Dirigir de forma compatível com o veículo, o terreno e a situação interpretada, respeitando colisões, danos e limitações do cenário.</p><p class="rule-example"><strong>Exemplo:</strong> Continuar dirigindo normalmente após uma colisão grave que deveria impedir a continuidade da ação.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 3 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🦘</span><h3>BUNNY HOP</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Pulos repetidos para obter vantagem</p><p class="rule-definition">Utilizar saltos consecutivos de maneira artificial para aumentar a velocidade, dificultar interações ou conseguir vantagem indevida durante uma ação.</p><p class="rule-example"><strong>Exemplo:</strong> Pular sem parar durante uma corrida para tentar escapar de uma situação de RP.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 3 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="advertencia banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🎭</span><h3>OUT OF CHARACTER (OOC)</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>Advertência.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Falar fora do personagem</p><p class="rule-definition">Quebrar a interpretação usando assuntos da vida real, comandos, reclamações administrativas ou informações externas dentro de uma cena. Questões fora do RP devem ser tratadas nos canais adequados da cidade.</p><p class="rule-example"><strong>Exemplo:</strong> Discussão sobre bugs ou denúncias de infrações pelo microfone no meio de uma ação.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>Advertência.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 3 dias de banimento.</p></div>
+    </div>
     </article>
 <article class="rule-card" data-tags="prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🧠</span><h3>NEW LIFE RULE (NLR)</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="rule-subtitle">Regra da nova vida</p><p class="rule-definition">Após uma morte definitiva no RP, o jogador deve respeitar o reinício da história do personagem e não usar lembranças da cena que resultou na morte para obter vantagem ou retomar o conflito. As situações de atendimento médico seguem as regras da cidade.</p><p class="rule-example"><strong>Exemplo:</strong> Retornar imediatamente à mesma ação para se vingar após a morte e o reinício do personagem.</p></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição</span><p>30 a 60 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 3 dias de banimento.</p></div>
+    </div>
     </article>
-<article class="rule-card" data-tags="prisao banimento">
+</div>
+      </div>
+      <div class="rule-group" id="actions-group">
+      <h3 class="group-heading">Ações permitidas com regras</h3><p class="group-description">As ações abaixo fazem parte do roleplay. As penalidades indicadas são aplicadas somente em caso de descumprimento das regras.</p>
+      <div class="rule-grid action-grid">
+<article class="rule-card action-card" data-tags="acao prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">💰</span><h3>ASSALTO</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>60 a 120 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="action-status">✓ Permitido com regras</p><p class="rule-definition">Assaltos são permitidos dentro do RP, desde que respeitem os limites definidos pela cidade.</p><h4>Regras da ação</h4><ul class="action-list"><li>Ter um contexto válido de RP e respeitar as regras de abordagem da cidade.</li><li>Não iniciar a ação em uma safe zone ou em locais em que assaltos sejam proibidos.</li><li>Respeitar o amor à vida, o realismo e os limites dos participantes; não recorrer a RDM, VDM ou Power Gaming.</li><li>Não exigir bens, dinheiro ou informações fora do jogo. Respeitar as restrições de itens e valores estabelecidas pela administração.</li><li>Não utilizar o assalto para perseguir, humilhar ou atrapalhar repetidamente outros jogadores.</li></ul></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição por descumprimento</span><p>60 a 120 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 3 dias de banimento.</p></div>
+    </div>
     </article>
-<article class="rule-card" data-tags="prisao banimento">
+<article class="rule-card action-card" data-tags="acao prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🔒</span><h3>SEQUESTRO</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>60 a 120 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="action-status">✓ Permitido com regras</p><p class="rule-definition">Sequestros são permitidos como cenas de roleplay, seguindo as regras e os limites de participação da cidade.</p><h4>Regras da ação</h4><ul class="action-list"><li>A ação precisa ter um motivo válido dentro do RP e não pode servir para assediar um jogador fora do personagem.</li><li>Não iniciar a cena em safe zones ou em áreas onde a ação seja proibida.</li><li>Todos os envolvidos devem respeitar o amor à vida, os limites do personagem e a possibilidade de interpretação dos demais.</li><li>Não exigir atos de Dark RP, informações pessoais, pagamentos reais ou qualquer coisa fora da cidade.</li><li>Respeitar as regras de negociação, tempo máximo, resgate e quantidade de participantes quando estabelecidas pela administração; não prolongar a cena abusivamente.</li><li>Concluir a cena de forma coerente, respeitando o desfecho e as orientações da staff.</li></ul></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição por descumprimento</span><p>60 a 120 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 7 dias de banimento.</p></div>
+    </div>
     </article>
-<article class="rule-card" data-tags="prisao banimento">
+<article class="rule-card action-card" data-tags="acao prisao banimento">
       <div class="rule-heading"><span class="rule-icon" aria-hidden="true">🚔</span><h3>PERSEGUIÇÃO</h3></div>
-      <div class="penalty primary"><span class="penalty-label">Punição</span><p>Caso o jogador descumpra alguma regra durante a perseguição, receberá de 60 a 120 minutos de prisão administrativa.</p></div>
+      <div class="rule-info"><p class="action-status">✓ Permitido com regras</p><p class="rule-definition">Perseguições policiais e outras perseguições justificadas pela história são permitidas dentro das regras do RP.</p><h4>Regras da ação</h4><ul class="action-list"><li>Deve existir um contexto válido para a perseguição. Não perseguir jogadores aleatórios para atrapalhar sua experiência.</li><li>Respeitar o Drive RP e o realismo do veículo, do terreno, das colisões e dos ferimentos.</li><li>Não usar VDM, Power Gaming, modificações proibidas nem explorar bugs para obter vantagem.</li><li>Não recorrer a Combat Logging ou a áreas protegidas para anular indevidamente uma ação em andamento.</li><li>Respeitar o desfecho da cena, o amor à vida e as orientações da administração.</li></ul></div>
+      <div class="penalties"><div class="penalty primary"><span class="penalty-label">Punição por descumprimento</span><p>Caso o jogador descumpra alguma regra durante a perseguição, receberá de 60 a 120 minutos de prisão administrativa.</p></div>
       <div class="penalty repeat"><span class="penalty-label">Reincidência</span><p>1 a 7 dias de banimento.</p></div>
+    </div>
     </article>
       </div>
-      <div class="empty" id="empty" hidden><h3>Nenhuma infração encontrada</h3><p>Tente outro termo ou limpe os filtros.</p><button class="hero-button" type="button" id="reset-empty">Ver todas as regras</button></div>
+      </div>
+      <div class="empty" id="empty" hidden><h3>Nenhuma regra encontrada</h3><p>Tente outro termo ou limpe os filtros.</p><button class="hero-button" type="button" id="reset-empty">Ver todas as regras</button></div>
     </section>
     <section id="acumulativas" class="accum" aria-labelledby="accum-title">
       <div class="section-head"><div><h2 id="accum-title"><span aria-hidden="true">🚨</span> Punições acumulativas</h2></div></div>

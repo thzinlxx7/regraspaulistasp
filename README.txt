@@ -20,11 +20,27 @@ HOSPEDAR NA VERCEL (VIA GITHUB)
    Output Directory: .
 5. Clique em Deploy. Depois de publicado, a Vercel fornecerá a URL.
 
+ATUALIZAR O SITE QUE JÁ ESTÁ NA VERCEL
+1. Abra o mesmo repositório do GitHub usado para publicar o site.
+2. Envie os arquivos index.html, style.css e script.js atualizados,
+   substituindo os arquivos antigos na raiz do repositório.
+3. Confirme em Commit changes. A Vercel deverá iniciar uma nova
+   implantação automaticamente se a integração Git estiver ativa.
+4. Confira o resultado na Vercel. Não é necessário criar outro projeto.
+
 EDITAR AS REGRAS
-Abra index.html em um editor de texto. Cada infração é um article
+Abra index.html em um editor de texto. Cada regra é um article
 com a classe rule-card. Alterações aparecem após atualizar o arquivo.
-Se adicionar ou remover infrações, atualize também o número no início.
+Se adicionar ou remover regras, atualize também o número no início.
 A busca e a contagem de resultados se atualizam automaticamente.
 
 O projeto não contém links inventados do Discord ou de outras páginas.
 O site ainda não está publicado; a publicação é realizada na sua conta.
+
+
+REVISÃO DA ADMINISTRAÇÃO
+As explicações e regras de ações são propostas gerais de RP. Confirme
+os termos específicos (especialmente Loot Boxing, Respect RP e NLR)
+e as condições locais de assalto, sequestro e perseguição. Nenhum
+limite numérico de tempo, valores ou quantidade de jogadores foi inventado.
+As penalidades originais informadas foram preservadas.
